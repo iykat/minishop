@@ -1,5 +1,5 @@
-import Layout from "./components/Layout";
+import { MiniShopsPage } from "./components/MiniShopsPage";
 
 export default function App() {
-  return <Layout />;
+  return <MiniShopsPage />;
 }

@@ -1,0 +1,34 @@
+{
+  "minishops": [
+    {
+      "id": 1,
+      "name": "Bean & Bloom Coffee",
+      "category": "Cafe",
+      "location": "Accra"
+    },
+    {
+      "id": 2,
+      "name": "Pixel Threads",
+      "category": "Clothing",
+      "location": "Kumasi"
+    },
+    {
+      "id": 3,
+      "name": "Green Crate Grocers",
+      "category": "Groceries",
+      "location": "Takoradi"
+    },
+    {
+      "id": 4,
+      "name": "Wired Gadgets",
+      "category": "Electronics",
+      "location": "Tema"
+    },
+    {
+      "id": 5,
+      "name": "Page Turn Books",
+      "category": "Bookstore",
+      "location": "Cape Coast"
+    }
+  ]
+}
